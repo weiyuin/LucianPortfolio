@@ -249,7 +249,7 @@ window.SITE_DATA = {
       description: "Hiển thị kết quả hiệu chuẩn liên kết trong dự án Machine Vision."
     },
     {
-      id: "Code",
+      id: "code-luong-giac",
       title: "Code liên quan đến lượng giác",
       type: "code",
       categoryId: "code-learning",
@@ -259,7 +259,7 @@ window.SITE_DATA = {
       description: "Các hàm lượng giác."
     },
     {
-      id: "Code",
+      id: "code-anh-xa",
       title: "Code ánh xạ 1 điểm qua 1 đường thẳng phản xạ (đối xứng trục) với phương ngang 1 góc alpha.",
       type: "code",
       categoryId: "code-learning",
@@ -269,7 +269,7 @@ window.SITE_DATA = {
       description: "Code ánh xạ 1 điểm qua 1 đường thẳng phản xạ (đối xứng trục) với phương ngang 1 góc alpha."
     },
     {
-      id: "Code",
+      id: "code-tao-duong-tron",
       title: "Tạo đường tròn ngoại tiếp 3 điểm",
       type: "code",
       categoryId: "code-learning",
