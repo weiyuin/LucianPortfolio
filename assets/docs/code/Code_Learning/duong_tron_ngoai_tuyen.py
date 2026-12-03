@@ -1,5 +1,4 @@
 import math
-import GvVisionAssembly
 from ScImageShow import ScImageShow
 
 pA = GvVisionAssembly.sc2Vector(305.4, 360.8)

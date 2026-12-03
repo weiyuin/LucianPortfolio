@@ -258,6 +258,26 @@ window.SITE_DATA = {
       tags: ["Python", "学习"],
       description: "Các hàm lượng giác."
     },
+    {
+      id: "Code",
+      title: "Code ánh xạ 1 điểm qua 1 đường thẳng phản xạ (đối xứng trục) với phương ngang 1 góc alpha.",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/code_anh_xa.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "Code ánh xạ 1 điểm qua 1 đường thẳng phản xạ (đối xứng trục) với phương ngang 1 góc alpha."
+    },
+    {
+      id: "Code",
+      title: "Tạo đường tròn ngoại tiếp 3 điểm",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/code_tao_duong_tron.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "Code tìm tâm và bán kính đường tròn ngoại tiếp 3 điểm A,B,C cho trước."
+    },
     //校针
     {
       id: "校针计算偏差",
