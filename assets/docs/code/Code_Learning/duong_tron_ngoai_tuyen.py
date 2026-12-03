@@ -1,8 +1,9 @@
 import math
+import GvVisionAssembly
 from ScImageShow import ScImageShow
 
 pA = GvVisionAssembly.sc2Vector(305.4, 360.8)
-pB = GvVisionAssembly.sc2Vector(600.0, 400.0)
+pB = GvVisionAssembly.sc2Vector(500.0, 400.0)
 pC = GvVisionAssembly.sc2Vector(894.6, 360.8)
 
 
@@ -18,26 +19,37 @@ def tinh_goc(dinh, diem1, diem2):
     return math.degrees(goc_rad)
 
 
-#goc
+# Tinh goc
 goc_A = tinh_goc(pA, pB, pC)#BAC
 goc_B = tinh_goc(pB, pA, pC)#ABC
 goc_C = tinh_goc(pC, pA, pB)#ACB
-print(goc_A,goc_B,goc_B)
 goc_AOB = 2 * goc_C
 goc_BOC = 2 * goc_A
-print(goc_AOB,goc_BOC)
+goc_cung = goc_AOB + goc_BOC
+
+
+# Ban kinh theo dinh ly sin: R = AC / (2 * sin B)
 canh_AC = pA.Distance(pC)
 R = canh_AC / (2 * math.sin(math.radians(goc_B)))
 
 
-# Tim O
+# Tim tam O: O nam tren trung truc cua AC, cach trung diem M mot doan R * cos(B)
 xM = (pA.GetX() + pC.GetX()) / 2
 yM = (pA.GetY() + pC.GetY()) / 2
-pM = GvVisionAssembly.sc2Vector(xM, yM)
-BM = pB.Distance(pM)
 
-xO = pB.GetX() + R * (xM - pB.GetX()) / BM
-yO = pB.GetY() + R * (yM - pB.GetY()) / BM
+# vector phap tuyen don vi cua AC
+nx = -(pC.GetY() - pA.GetY()) / canh_AC
+ny = (pC.GetX() - pA.GetX()) / canh_AC
+
+# quay phap tuyen ve phia diem B
+if nx * (pB.GetX() - xM) + ny * (pB.GetY() - yM) < 0:
+    nx = -nx
+    ny = -ny
+
+# B nhon -> O cung phia B, B tu -> cos(B) < 0 nen O nam phia ben kia
+h = R * math.cos(math.radians(goc_B))
+xO = xM + h * nx
+yO = yM + h * ny
 pO = GvVisionAssembly.sc2Vector(xO, yO)
 
 

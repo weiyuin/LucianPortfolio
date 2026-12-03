@@ -273,7 +273,7 @@ window.SITE_DATA = {
       title: "Tạo đường tròn ngoại tiếp 3 điểm",
       type: "code",
       categoryId: "code-learning",
-      path: "Code_Learning/code_tao_duong_tron.py",
+      path: "Code_Learning/duong_tron_ngoai_tuyen.py",
       language: "python",
       tags: ["Python", "学习"],
       description: "Code tìm tâm và bán kính đường tròn ngoại tiếp 3 điểm A,B,C cho trước."
