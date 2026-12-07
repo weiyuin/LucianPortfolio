@@ -219,6 +219,16 @@ window.SITE_DATA = {
     },
     //Code_Learning
     {
+      id: "align_LEVEL5",
+      title: "alignLEVEL5",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/align_LEVEL5.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "Hàm alignLEVEL5 dùng để hiệu chỉnh vị trí của một hình ảnh (image) dựa trên các điểm đặc trưng (feature points) và các tham số hiệu chỉnh (alignment parameters)."
+    },
+    {
       id: "Blob2LineSeg",
       title: "Blob2LineSeg",
       type: "code",
