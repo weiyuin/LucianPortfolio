@@ -229,6 +229,16 @@ window.SITE_DATA = {
       description: "Hàm alignLEVEL5 dùng để hiệu chỉnh vị trí của một hình ảnh (image) dựa trên các điểm đặc trưng (feature points) và các tham số hiệu chỉnh (alignment parameters)."
     },
     {
+      id: "noisuytuyentinh",
+      title: "Nội suy tuyến tính",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/noi_suy_tuyen_tinh.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "Hàm nội suy tuyến tính dùng để tạo ra các giá trị trung gian giữa các điểm dữ liệu đã biết, giúp ước lượng giá trị tại các vị trí chưa biết."
+    },
+    {
       id: "Blob2LineSeg",
       title: "Blob2LineSeg",
       type: "code",
