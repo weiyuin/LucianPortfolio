@@ -236,7 +236,17 @@ window.SITE_DATA = {
       path: "Code_Learning/noi_suy_tuyen_tinh.py",
       language: "python",
       tags: ["Python", "学习"],
-      description: "Hàm nội suy tuyến tính dùng để tạo ra các giá trị trung gian giữa các điểm dữ liệu đã biết, giúp ước lượng giá trị tại các vị trí chưa biết."
+      description: "Tạo tập hợp các điểm nội suy tuyến tính cách đều nhau giữa hai điểm đầu và cuối nằm từ trung điểm trên một đường thẳng."
+    },
+    {
+      id: "cung_tron_nho",
+      title: "Cung tròn nhỏ",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/cung_tron_nho.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "Tạo tập hợp điểm trên một cung tròn nhỏ dựa trên bán kính, góc bắt đầu và góc kết thúc."
     },
     {
       id: "Blob2LineSeg",
