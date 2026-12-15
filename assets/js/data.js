@@ -229,6 +229,16 @@ window.SITE_DATA = {
       description: "Hàm alignLEVEL5 dùng để hiệu chỉnh vị trí của một hình ảnh (image) dựa trên các điểm đặc trưng (feature points) và các tham số hiệu chỉnh (alignment parameters)."
     },
     {
+      id: "duiwei_lv5",
+      title: "duiwei_lv5",
+      type: "code",
+      categoryId: "code-learning",
+      path: "Code_Learning/duiwei_lv5.py",
+      language: "python",
+      tags: ["Python", "学习"],
+      description: "对位Level5函数，用于根据特征点和对位参数调整图像的位置。"
+    },
+    {
       id: "noisuytuyentinh",
       title: "Nội suy tuyến tính",
       type: "code",
